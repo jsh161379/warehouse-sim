@@ -1,0 +1,10 @@
+build/
+target/
+out/
+.gradle/
+results/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store

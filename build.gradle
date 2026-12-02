@@ -1,0 +1,67 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group = 'com.warehouse'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+javafx {
+    version = '21.0.5'
+    modules = ['javafx.controls']
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+application {
+    mainClass = 'com.warehouse.Main'
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+test {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+    }
+}
+
+// 헤드리스 비교 실험 실행: ./gradlew experiment
+tasks.register('experiment', JavaExec) {
+    group = 'verification'
+    description = '충돌 회피/로봇 대수/작업 할당 비교 실험을 실행하고 CSV를 남긴다'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.warehouse.experiment.ExperimentRunner'
+    args 'results'
+}
+
+// 불변식 검증: ./gradlew integrity
+tasks.register('integrity', JavaExec) {
+    group = 'verification'
+    description = '충돌 없음 등 시뮬레이션 불변식을 전 구간에서 확인한다'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.warehouse.experiment.IntegrityCheck'
+}
+
+// 예약 테이블 성능 측정: ./gradlew benchmark
+tasks.register('benchmark', JavaExec) {
+    group = 'verification'
+    description = '예약 테이블 삭제 성능을 전체순회 방식과 비교한다'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.warehouse.experiment.ReservationBenchmark'
+}

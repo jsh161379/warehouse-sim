@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" font-family="'Noto Sans CJK KR','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="78" y="34" fill="#191919" font-size="16" font-weight="700">로봇 대수별 처리량 — 24대에서 최대, 그 이상은 감소</text>
+<text x="78" y="54" fill="#666666" font-size="12">창고 40×24 · 포화 주문 · 시공간 예약 A* · 2,000틱 (워밍업 200틱 제외)</text>
+<text x="78" y="76" fill="#666666" font-size="11">처리량 (건/100틱)</text>
+<line x1="78" y1="230.0" x2="770" y2="230.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="234.0" fill="#666666" font-size="11" text-anchor="end">0</text>
+<line x1="78" y1="201.6" x2="770" y2="201.6" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="205.6" fill="#666666" font-size="11" text-anchor="end">5</text>
+<line x1="78" y1="173.2" x2="770" y2="173.2" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="177.2" fill="#666666" font-size="11" text-anchor="end">10</text>
+<line x1="78" y1="144.8" x2="770" y2="144.8" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="148.8" fill="#666666" font-size="11" text-anchor="end">15</text>
+<line x1="78" y1="116.4" x2="770" y2="116.4" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="120.4" fill="#666666" font-size="11" text-anchor="end">20</text>
+<line x1="78" y1="88.0" x2="770" y2="88.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="92.0" fill="#666666" font-size="11" text-anchor="end">25</text>
+<text x="78.0" y="250" fill="#666666" font-size="11" text-anchor="middle">1</text>
+<text x="131.2" y="250" fill="#666666" font-size="11" text-anchor="middle">4</text>
+<text x="202.2" y="250" fill="#666666" font-size="11" text-anchor="middle">8</text>
+<text x="273.2" y="250" fill="#666666" font-size="11" text-anchor="middle">12</text>
+<text x="344.2" y="250" fill="#666666" font-size="11" text-anchor="middle">16</text>
+<text x="415.1" y="250" fill="#666666" font-size="11" text-anchor="middle">20</text>
+<text x="486.1" y="250" fill="#666666" font-size="11" text-anchor="middle">24</text>
+<text x="557.1" y="250" fill="#666666" font-size="11" text-anchor="middle">28</text>
+<text x="628.1" y="250" fill="#666666" font-size="11" text-anchor="middle">32</text>
+<text x="699.0" y="250" fill="#666666" font-size="11" text-anchor="middle">36</text>
+<text x="770.0" y="250" fill="#666666" font-size="11" text-anchor="middle">40</text>
+<polyline points="78.0,219.3 95.7,209.8 131.2,189.3 166.7,169.7 202.2,154.0 237.7,146.7 273.2,126.9 344.2,119.9 415.1,106.3 486.1,94.7 557.1,120.3 628.1,118.0 699.0,104.5 770.0,111.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="219.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="95.7" cy="209.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="131.2" cy="189.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="166.7" cy="169.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="202.2" cy="154.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.7" cy="146.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="273.2" cy="126.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="344.2" cy="119.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="415.1" cy="106.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="486.1" cy="94.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="557.1" cy="120.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="628.1" cy="118.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="699.0" cy="104.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="770.0" cy="111.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line x1="486.1" y1="102.7" x2="486.1" y2="230" stroke="#257de0" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+<circle cx="486.1" cy="94.7" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="486.1" y="70.7" fill="#191919" font-size="13" font-weight="700" text-anchor="middle">최대 23.82건</text>
+<text x="486.1" y="85.7" fill="#666666" font-size="11" text-anchor="middle">로봇 24대</text>
+<text x="780.0" y="115.4" fill="#666666" font-size="12">20.88건</text>
+<text x="78" y="332" fill="#191919" font-size="16" font-weight="700">이동 시도 중 앞이 막힌 비율 — 단조 증가</text>
+<text x="78" y="352" fill="#666666" font-size="12">같은 실행에서 측정. 추가 로봇의 이득을 혼잡 손실이 잡아먹는다</text>
+<text x="78" y="374" fill="#666666" font-size="11">막힘 비율</text>
+<line x1="78" y1="528.0" x2="770" y2="528.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="532.0" fill="#666666" font-size="11" text-anchor="end">0%</text>
+<line x1="78" y1="487.4" x2="770" y2="487.4" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="491.4" fill="#666666" font-size="11" text-anchor="end">20%</text>
+<line x1="78" y1="446.9" x2="770" y2="446.9" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="450.9" fill="#666666" font-size="11" text-anchor="end">40%</text>
+<line x1="78" y1="406.3" x2="770" y2="406.3" stroke="#e5e5e5" stroke-width="1"/>
+<text x="68" y="410.3" fill="#666666" font-size="11" text-anchor="end">60%</text>
+<text x="78.0" y="548" fill="#666666" font-size="11" text-anchor="middle">1</text>
+<text x="131.2" y="548" fill="#666666" font-size="11" text-anchor="middle">4</text>
+<text x="202.2" y="548" fill="#666666" font-size="11" text-anchor="middle">8</text>
+<text x="273.2" y="548" fill="#666666" font-size="11" text-anchor="middle">12</text>
+<text x="344.2" y="548" fill="#666666" font-size="11" text-anchor="middle">16</text>
+<text x="415.1" y="548" fill="#666666" font-size="11" text-anchor="middle">20</text>
+<text x="486.1" y="548" fill="#666666" font-size="11" text-anchor="middle">24</text>
+<text x="557.1" y="548" fill="#666666" font-size="11" text-anchor="middle">28</text>
+<text x="628.1" y="548" fill="#666666" font-size="11" text-anchor="middle">32</text>
+<text x="699.0" y="548" fill="#666666" font-size="11" text-anchor="middle">36</text>
+<text x="770.0" y="548" fill="#666666" font-size="11" text-anchor="middle">40</text>
+<polyline points="78.0,528.0 95.7,526.2 131.2,519.3 166.7,509.5 202.2,507.3 237.7,488.2 273.2,490.5 344.2,460.4 415.1,448.9 486.1,436.1 557.1,412.2 628.1,406.3 699.0,404.3 770.0,398.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="528.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="95.7" cy="526.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="131.2" cy="519.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="166.7" cy="509.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="202.2" cy="507.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.7" cy="488.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="273.2" cy="490.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="344.2" cy="460.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="415.1" cy="448.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="486.1" cy="436.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="557.1" cy="412.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="628.1" cy="406.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="699.0" cy="404.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="770.0" cy="398.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="780.0" y="402.0" fill="#191919" font-size="13" font-weight="700">64.1%</text>
+<text x="88.0" y="518.0" fill="#666666" font-size="11">0.0%</text>
+<text x="424" y="572" fill="#666666" font-size="11" text-anchor="middle">로봇 수 (대)</text>
+</svg>
