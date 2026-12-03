@@ -17,13 +17,17 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-          cache: gradle
+
+      - name: Gradle 설치
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
 
       - name: 빌드와 단위 테스트
-        run: ./gradlew build --no-daemon
+        run: gradle build --no-daemon
 
       - name: 시뮬레이션 불변식 검증
-        run: ./gradlew integrity --no-daemon
+        run: gradle integrity --no-daemon
 
       - name: 예약 테이블 성능 측정
-        run: ./gradlew benchmark --no-daemon
+        run: gradle benchmark --no-daemon
